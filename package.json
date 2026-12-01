@@ -18,7 +18,7 @@
 	},
 	"dependencies": {
 		"@react-three/drei": "^10.7.8",
-		"@react-three/fiber": "^9.7.0",
+		"@react-three/fiber": "^9.8.2",
 		"@sanity/client": "^7.27.0",
 		"@sanity/image-url": "^2.1.1",
 		"gsap": "^3.15.0",
@@ -28,7 +28,7 @@
 		"react-router": "7.18.4",
 		"remix-utils": "^9.3.1",
 		"styled-components": "^6.5.3",
-		"three": "^0.186.0"
+		"three": "^0.187.0"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.5.13",
@@ -39,7 +39,7 @@
 		"@types/node": "^22.20.2",
 		"@types/react": "^19.3.0",
 		"@types/react-dom": "^19.3.0",
-		"@types/three": "^0.186.0",
+		"@types/three": "^0.187.0",
 		"estree-util-value-to-estree": "^3.5.0",
 		"github-slugger": "^2.0.0",
 		"gray-matter": "^4.0.3",
